@@ -76,8 +76,8 @@ class Nishita:
 <h2 align="center">📊 GitHub Universe 📊</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=git-Nishita&show_icons=true&theme=radical&hide_border=true" height="170" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=git-Nishita&layout=compact&theme=radical&hide_border=true" height="170" alt="Top languages">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=git-Nishita&theme=radical" height="170" alt="GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=git-Nishita&theme=radical" height="170" alt="Top languages">
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=git-Nishita&theme=radical&hide_border=true" alt="GitHub streak">
