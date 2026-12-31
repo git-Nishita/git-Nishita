@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/world.svg" width="100%" alt="World map: BIT Bangalore, SWOC contributor, Brief Ready, Nudge. Next stop: internship."></p>
 
-<p align="center"><img src="assets/inventory.svg" width="100%" alt="Python, C, JavaScript, TypeScript, SQL, HTML, CSS, React, Tailwind, Git, GitHub, VS Code, DBMS"></p>
+<p align="center"><img src="assets/inventory.svg" width="100%" alt="Python, C, C++ for DSA, JavaScript, TypeScript, SQL, HTML, CSS, React, Tailwind, Git, GitHub, VS Code, DBMS"></p>
 
 <p align="center">
   <a href="https://code-encoders-hackthon-briefready.vercel.app/"><img src="assets/brief.svg" width="49%" alt="Brief Ready: turns vague project requests into draft briefs"></a>
