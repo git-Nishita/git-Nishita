@@ -13,6 +13,12 @@
   <a href="https://github.com/git-Nishita/nudge-ultimate-to-do-app">Nudge code</a>
 </p>
 
+<p align="center"><img src="https://raw.githubusercontent.com/git-Nishita/git-Nishita/output/scores.svg" width="100%" alt="Contributions, streaks and public repositories"></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/git-Nishita/git-Nishita/output/city.svg" width="100%" alt="Contribution graph for the last 12 months"></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/git-Nishita/git-Nishita/output/languages.svg" width="100%" alt="Most used languages"></p>
+
 <p align="center"><img src="https://raw.githubusercontent.com/git-Nishita/git-Nishita/output/github-snake-dark.svg" width="100%" alt="Snake eating contribution graph"></p>
 
 <p align="center">
